@@ -1,0 +1,119 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    /* border: 2px solid red; */
+    height: 20px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+}
+.one{
+    border: 2px solid;
+    width: 50%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.two{
+    /* border: 2px solid green; */
+    width: 50%;
+    gap: 30px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+.one a{
+    text-decoration: none;
+    color: white;
+}
+.two a{
+    text-decoration: none;
+    color: white;
+}
+.more {
+    position: relative;
+}
+
+#div1 {
+    position: absolute;
+    top: 30px;
+    left: 0;
+    background-color: black;
+    color: white;
+    min-width: 150px;
+    z-index: 1000;
+}
+
+#div1 ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+#div1 li {
+    padding: 10px;
+    cursor: pointer;
+}
+
+#div1 li:hover {
+    background-color: gray;
+}
+.container2{
+    border: 2px solid;
+    height: 100vh;
+    width: 20vw;
+    position: fixed;
+    right: -310px;
+}
+.log{
+    border: 2px solid;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: aqua;
+}
+#btn2{
+    width: 270px;
+
+}
+.three{
+    /* border: 2px solid blue; */
+    position: fixed;
+    right: 0px;
+}
+.three #icon{
+    color: white;
+}
+.three #icon{
+    display: none;
+}
+
+@media screen and (width<=600px) {
+    .one{
+        display: none;
+        flex-direction: column;
+    }
+    .two{
+        display: none;
+    }
+    .three #icon{
+        display: block;
+    }
+}
+
+.container3{
+    /* border: 2px solid green; */
+    height: 700px;
+    width: 100%;
+}
+#image{
+    height: 100%;
+    width: 100%;
+}
